@@ -1,14 +1,15 @@
-"""Custody of the Blanket.
+"""Gravity Lesson, Attendance Mandatory.
 
-One line: the text an alarm clock sends after the fifth snooze. It
-has stopped pleading and started reporting the situation.
+One line: the text an alarm clock sends after the fifth snooze. The
+cat is about to demonstrate physics on a mug, and the clock would
+like the sleeper awake for the lesson.
 """
 
 import os
 
 ENTRY = (
-    "Fifth snooze: your blanket has custody of you, the floor is "
-    "freezing, and your 9 a.m. meeting just learned your name."
+    "Fifth snooze: the cat is giving your mug a gravity lesson and "
+    "attendance is mandatory, so class is in session."
 )
 
 

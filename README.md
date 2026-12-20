@@ -1,7 +1,7 @@
-# Custody of the Blanket
+# Gravity Lesson, Attendance Mandatory
 
 One line: the text an alarm clock sends after the fifth snooze, when
-pleading has failed and it switches to reporting the damage.
+the cat has taken over the morning curriculum.
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31
 
@@ -11,8 +11,8 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-tidy-panda-32-the-funni
 
 Run `python3 main.py`; it writes the text to `/output/entry.txt`.
 
-Instead of shouting wake up for the sixth time, this clock names the
-three forces actually holding the sleeper down: the blanket that has
-taken custody, the freezing floor waiting outside it, and the 9 a.m.
-meeting that has just learned their name. Concrete morning detail,
-under the 140-character limit, in one deadpan line.
+Instead of shouting wake up for the sixth time, this clock reports
+a more urgent appointment: the cat is teaching the mug about
+gravity, attendance is mandatory, and class is already in session.
+A specific, visual morning detail, under the 140-character limit,
+in one deadpan line.
